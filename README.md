@@ -1,16 +1,13 @@
-## Hi there 👋
+<h3 align="center">I'm Krarens, a Front-End Developer crafting clean and responsive web interfaces 🚀</h3>
 
-<!--
-**Krarens/Krarens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on **inventory-system** and front-end web projects
+- 💬 Ask me about **HTML, CSS, JavaScript, TypeScript, React, or UI design**
+- ⚡ Fun fact: **When I'm not coding, I like to skate, play my bass guitar, hang out with cats and dogs, and occasionally do photography 🛹🎸🐾📷**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Skill Set
+
+| Frontend | Backend & Database | Tools & Design |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev" /> | <img src="https://skillicons.dev" /> | <img src="https://skillicons.dev" /> |
