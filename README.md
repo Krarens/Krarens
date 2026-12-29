@@ -5,9 +5,8 @@
 - ⚡ Fun fact: **When I'm not coding, I like to skate, play my bass guitar, hang out with cats and dogs, and occasionally do photography 🛹🎸🐾📷**
 
 ---
-
 ### My Skill Set
 
 | Frontend | Backend & Database | Tools & Design |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev" /> | <img src="https://skillicons.dev" /> | <img src="https://skillicons.dev" /> |
+| ![Frontend](https://skillicons.dev) | ![Backend](https://skillicons.dev) | ![Tools](https://skillicons.dev) |
